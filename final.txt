@@ -1,3 +1,3 @@
-Created `[CodexTest.txt](/workspace/CodexTest.txt)` with the exact content:
+Created `CodexTest.txt` at `/workspace` with this exact content:
 
-`This is a third Codex Test-File! blablabla!!😀`
+`This is a fourth Codex Test-File! blablabla!!😀`
